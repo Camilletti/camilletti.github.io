@@ -190,6 +190,23 @@ ul.task-list input[type="checkbox"] {
   color: var(--global-theme-color);
 }
 
+// Motto (about page)
+
+blockquote.motto {
+  margin: 1rem 0 0;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  font-style: italic;
+
+  .motto-author {
+    margin-top: 0.4rem;
+    font-size: 0.9rem;
+    font-style: normal;
+    text-align: right;
+    color: var(--global-text-color-light);
+  }
+}
+
 // Profile
 
 .profile {

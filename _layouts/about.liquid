@@ -12,6 +12,14 @@ layout: default
       {% endif %}
     </h1>
     <p class="desc">{{ page.subtitle }}</p>
+    {% if page.motto and page.motto.text %}
+      <blockquote class="motto">
+        <p>{{ page.motto.text }}</p>
+        {% if page.motto.author %}
+          <footer class="motto-author">— {{ page.motto.author }}</footer>
+        {% endif %}
+      </blockquote>
+    {% endif %}
   </header>
 
   <article>

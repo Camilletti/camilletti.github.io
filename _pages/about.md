@@ -4,6 +4,10 @@ title: about
 permalink: /
 subtitle: <a href='#'>SISSA - international school for advanced studies</a>. Trieste, Italy. acamille@sissa.it.
 
+motto:
+  text: "If we assume that all matter would disappear from the world, then, before relativity, one believed that space and time would continue existing in an empty world. But, according to the theory of relativity, if matter and its motion disappeared there would no longer be any space or time."
+  author: Albert Einstein
+
 profile:
   align: right
   image: me_circle.png
