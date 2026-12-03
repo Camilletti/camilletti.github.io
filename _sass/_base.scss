@@ -194,9 +194,28 @@ ul.task-list input[type="checkbox"] {
 
 blockquote.motto {
   margin: 1rem 0 0;
-  padding: 0.5rem 1rem;
+  padding: 0.5rem 0;
+  border-left: none;
   font-size: 1rem;
   font-style: italic;
+
+  // opening/closing quotation marks, slightly larger than the text
+  p::before,
+  p::after {
+    font-size: 1.6em;
+    line-height: 0;
+    vertical-align: -0.25em;
+  }
+
+  p::before {
+    content: "\201C";
+    margin-right: 0.1em;
+  }
+
+  p::after {
+    content: "\201D";
+    margin-left: 0.1em;
+  }
 
   .motto-author {
     margin-top: 0.4rem;
